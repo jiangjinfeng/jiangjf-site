@@ -36,30 +36,32 @@ python3 -m http.server 8787
 ## 部署到 Cloudflare Pages
 
 站点是纯静态目录，**无需构建命令**，输出目录就是仓库根目录（`.`）。
+GitHub 仓库已建好并推送：`https://github.com/jiangjinfeng/jiangjf-site`（`main`）。域名 `jiangjf.com` 已注册在 Cloudflare 且 DNS 托管在 Cloudflare。
+本机 `wrangler` 尚未登录（`whoami` 返回 not authenticated），部署前需先完成 Cloudflare 授权。
 
 ### 方式 A：Cloudflare 控制台连接 GitHub（推荐，推送即自动部署）
 
-1. 先把本仓库推到 GitHub：`jiangjinfeng/jiangjf-site`（默认分支 `main`）。
-2. 登录 Cloudflare 控制台 → **Workers & Pages** → **Create** → **Pages** → **Connect to Git** → 选择 `jiangjinfeng/jiangjf-site`。
-3. 构建配置：Framework preset 选 `None`，Build command 留空，Build output directory 填 `.`。
-4. 部署成功后进入项目 → **Custom domains** → 添加 `jiangjf.com`（以及 `www.jiangjf.com` 按需），按提示在 DNS 添加 CNAME / 完成验证。
-5. 在 **SSL/TLS** 确认模式为 Full，开启 Always Use HTTPS。
+1. 登录 Cloudflare 控制台 → **Workers & Pages** → **Create** → **Pages** → **Connect to Git** → 选择 `jiangjinfeng/jiangjf-site`。
+2. 构建配置：Framework preset 选 `None`，Build command 留空，Build output directory 填 `.`。
+3. 部署成功后进入项目 → **Custom domains** → 添加 `jiangjf.com`（以及 `www.jiangjf.com` 按需）。域名 DNS 在同一 Cloudflare 账号下，会自动建好 CNAME / 完成验证。
+4. 在 **SSL/TLS** 确认模式为 Full，开启 Always Use HTTPS。
 
 ### 方式 B：本机 Wrangler 直传（不需要接 GitHub）
 
 ```bash
-# 首次登录（会打开浏览器授权 Cloudflare）
-npx wrangler login
-npx wrangler whoami
+# 首次登录（会打开浏览器授权 Cloudflare；也可改用 CLOUDFLARE_API_TOKEN 环境变量）
+npx -y wrangler@latest login
+npx -y wrangler@latest whoami
 
-# 首次建项目（部署即可创建）
-npx wrangler pages project create jiangjf-site --production-branch main
+# 首次建项目
+npx -y wrangler@latest pages project create jiangjf-site --production-branch main
 
 # 部署到生产环境（输出目录为当前目录）
-npx wrangler pages deploy . --project-name jiangjf-site --branch main
-```
+npx -y wrangler@latest pages deploy . --project-name jiangjf-site --branch main
 
-自定义域名：`npx wrangler pages domain add jiangjf.com --project-name jiangjf-site`（或到控制台 Custom domains 添加）。
+# 自定义域名：到 Cloudflare 控制台 → Workers & Pages → jiangjf-site → Custom domains 添加 jiangjf.com
+# （wrangler 4 没有 pages domain 子命令，绑域名走控制台）
+```
 
 ## 内容数据源（只读引用）
 
