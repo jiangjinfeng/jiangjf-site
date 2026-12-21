@@ -1,0 +1,5 @@
+.DS_Store
+.wrangler/
+.zcode-run.log
+TASK.md
+node_modules/
