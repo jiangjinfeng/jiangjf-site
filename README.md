@@ -12,10 +12,18 @@
 index.html                 单页站点（5 段：顶栏 / Hero / 精选作品 / 核心观点与最近发布 / 关于我 & 全平台入口 + 页脚）
 styles.css                 设计令牌与全部样式（对齐 lab-skin v2.2）
 main.js                    少量原生 JS：顶栏滚动状态、锚点高亮、进入视口浮现
-favicon.svg                站标（钴蓝圆角方块 + 白色烧瓶）
+favicon.ico                根路径回退站标（16/32/48 多尺寸 ICO，冰瓷蓝量子小精灵）
+favicon.svg                旧版兼容站标（内嵌冰瓷蓝量子小精灵裁切派生图，非重画）
 assets/
   avatar-circle.jpg        水彩头像（320×320，28KB，源：marketing/brand/assets/avatar-circle.jpg）
-  apple-touch-icon.png     iOS 主屏图标（180×180）
+  apple-touch-icon.png     iOS 主屏图标（180×180，水彩头像，保持不变）
+  icons/quantum-spirit-ice-ceramic-blue-v1/
+                           页面标签图标（原图裁紧留白派生，版本化路径绕过旧缓存）
+    favicon-16x16.png      16×16 PNG
+    favicon-32x32.png      32×32 PNG
+    favicon-48x48.png      48×48 PNG
+    favicon.ico            16/32/48 多尺寸 ICO
+                           原图：/Users/jaff/marketing/brand/assets/quantum-spirit-ice-ceramic-blue-v1.png
   og-cover.jpg             Open Graph 分享图（1200×630）
   works/                   三个项目的真实页面截图（1200×750 webp）
 robots.txt / sitemap.xml   SEO
