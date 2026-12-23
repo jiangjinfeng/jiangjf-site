@@ -6,7 +6,7 @@
   <title>江老师用 AI · 把 AI 用起来</title>
   <meta name="description" content="北京大学理论物理博士，在互联网公司工作多年，希望所有人都把 AI 用起来。三个小项目，表达我的三个观点：课堂小游戏、我的 YouTube 首页、GitHub 极简版。">
   <meta name="author" content="江老师">
-  <meta name="theme-color" content="#1d4ed8">
+  <meta name="theme-color" content="#0D9BD8">
   <link rel="canonical" href="https://jiangjf.com/">
   <link rel="icon" href="/assets/icons/quantum-spirit-ice-ceramic-blue-v1/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="/assets/icons/quantum-spirit-ice-ceramic-blue-v1/favicon-32x32.png">
@@ -50,152 +50,324 @@
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
 
-  <header class="topbar" id="topbar">
-    <div class="container topbar-inner">
+  <svg width="0" height="0" class="svg-defs" aria-hidden="true" focusable="false">
+    <symbol id="cloud" viewBox="0 0 176 80">
+      <g fill="currentColor">
+        <circle cx="34" cy="46" r="34"></circle>
+        <circle cx="74" cy="48" r="32"></circle>
+        <circle cx="124" cy="50" r="30"></circle>
+        <circle cx="154" cy="58" r="22"></circle>
+        <rect x="34" y="40" width="120" height="40" rx="20"></rect>
+      </g>
+    </symbol>
+    <symbol id="arrow" viewBox="0 0 16 16">
+      <path d="M2.5 8h11M9.5 4l4 4-4 4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"></path>
+    </symbol>
+  </svg>
+
+  <header class="nav" id="topbar">
+    <div class="wrap">
       <a class="brand" href="#top" aria-label="江老师用 AI">
-        <span class="brand-dot" aria-hidden="true"></span>
-        <span class="brand-name">江老师用 AI</span>
+        <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+          <circle cx="16" cy="16" r="16" fill="#0D9BD8"></circle>
+          <ellipse cx="16" cy="16.5" rx="11.2" ry="4.4" transform="rotate(-24 16 16.5)" fill="none" stroke="#D9F1FA" stroke-width="1.5"></ellipse>
+          <ellipse cx="16" cy="16.5" rx="11.2" ry="4.4" transform="rotate(24 16 16.5)" fill="none" stroke="#D9F1FA" stroke-width="1.5"></ellipse>
+          <circle cx="16" cy="16.5" r="6.8" fill="#FFFFFF"></circle>
+          <circle cx="13.5" cy="16.2" r="2" fill="none" stroke="#0A2A3D" stroke-width="1.3"></circle>
+          <circle cx="18.5" cy="16.2" r="2" fill="none" stroke="#0A2A3D" stroke-width="1.3"></circle>
+          <circle cx="24" cy="8.5" r="2.4" fill="#FCC054"></circle>
+        </svg>
+        <span>江老师用 AI</span>
       </a>
-      <nav class="nav" aria-label="外部平台">
-        <a class="nav-link" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <a class="nav-link" href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer">B站</a>
-        <a class="nav-link" href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer">抖音</a>
+
+      <div class="nav-actions">
+        <a class="btn btn-cloud btn-sm" href="#works">体验作品</a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+
+      <nav class="nav-links" id="navLinks" aria-label="主导航与外部平台">
+        <a href="#works">观点作品</a>
+        <a href="#philosophy">品牌理念</a>
+        <a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer">B站</a>
+        <a href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer">抖音</a>
       </nav>
     </div>
   </header>
 
-  <main id="main" class="page">
-    <div class="container" id="top">
-      <!-- 顶部通栏名片卡 -->
-      <section class="card hero-card" aria-labelledby="hero-title" data-reveal>
-        <div class="hero-left">
-          <div class="avatar-ring">
-            <img src="assets/avatar-circle.jpg" width="84" height="84" alt="江老师的水彩肖像头像" decoding="async" fetchpriority="high">
-          </div>
-          <div class="hero-copy">
-            <p class="cred">北京大学理论物理博士 · 前互联网从业者</p>
-            <h1 class="hero-title" id="hero-title">你好，我是江老师</h1>
-            <p class="hero-lead">
-              在互联网公司工作多年，现在希望<strong>所有人都把 AI 用起来</strong>。下面这 3 个小项目，分别代表我的 3 个观点——点开就能直接体验。
-            </p>
+  <main id="main">
+    <div id="top"></div>
+
+    <!-- 首屏：左文右景（晴空叙事） -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <span class="eyebrow reveal">北京大学理论物理博士 · 前互联网从业者</span>
+        <h1 class="display reveal" id="hero-title">你好，我是江老师</h1>
+        <p class="lead reveal">
+          在互联网公司工作多年，现在希望<strong>所有人都把 AI 用起来</strong>。下面这 3 个小项目，分别代表我的 3 个观点——点开就能直接体验。
+        </p>
+        <div class="actions reveal">
+          <a class="btn btn-sun" href="#works">
+            <span>浏览 3 个观点作品</span>
+            <svg class="ar" width="16" height="16" aria-hidden="true"><use href="#arrow"></use></svg>
+          </a>
+          <a class="btn btn-cloud" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a>
+        </div>
+        <div class="id-card reveal">
+          <img src="assets/avatar-circle.jpg" width="40" height="40" alt="江老师的水彩肖像头像" decoding="async" fetchpriority="high">
+          <span><b>小红书 · 视频号：</b>江老师用 AI</span>
+        </div>
+      </div>
+
+      <div class="hero-scene" id="scene">
+        <svg class="scene" viewBox="0 0 800 680" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+          <defs>
+            <filter id="grain" x="0" y="0" width="100%" height="100%">
+              <feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" stitchTiles="stitch"></feTurbulence>
+              <feColorMatrix type="matrix" values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .85 0"></feColorMatrix>
+            </filter>
+          </defs>
+          <circle class="sun" cx="624" cy="138" r="52" fill="#FCC054"></circle>
+          <g class="cloud-b">
+            <g fill="#D9F1FA" transform="translate(0 9)">
+              <circle cx="548" cy="116" r="18"></circle>
+              <circle cx="574" cy="110" r="24"></circle>
+              <circle cx="600" cy="116" r="18"></circle>
+              <rect x="548" y="102" width="52" height="32" rx="16"></rect>
+            </g>
+            <g fill="#FFFFFF">
+              <circle cx="548" cy="116" r="18"></circle>
+              <circle cx="574" cy="110" r="24"></circle>
+              <circle cx="600" cy="116" r="18"></circle>
+              <rect x="548" y="102" width="52" height="32" rx="16"></rect>
+            </g>
+          </g>
+          <g class="cloud-a">
+            <g fill="#D9F1FA" transform="translate(0 12)">
+              <circle cx="290" cy="232" r="36"></circle>
+              <circle cx="342" cy="216" r="50"></circle>
+              <circle cx="402" cy="222" r="44"></circle>
+              <circle cx="454" cy="234" r="32"></circle>
+              <rect x="290" y="222" width="164" height="46" rx="23"></rect>
+            </g>
+            <g fill="#FFFFFF">
+              <circle cx="290" cy="232" r="36"></circle>
+              <circle cx="342" cy="216" r="50"></circle>
+              <circle cx="402" cy="222" r="44"></circle>
+              <circle cx="454" cy="234" r="32"></circle>
+              <rect x="290" y="222" width="164" height="46" rx="23"></rect>
+            </g>
+          </g>
+          <path d="M0 508C80 458 140 398 212 362c60-30 104-24 148 12 50 42 98 84 166 110 64 25 148 22 214 6 26-6 46-4 60 4v186H0z" fill="#2F7FB6"></path>
+          <path d="M0 562C96 526 164 464 238 420c66-40 124-52 176-52s110 14 176 54c60 38 124 94 210 138v120H0z" fill="#1B5D92"></path>
+          <path d="M310 382c34-10 68-16 104-16s72 6 104 16l-8 24c-6-8-10-10-14-12-8 20-12 36-20 36s-12-20-18-32c-8 22-12 42-18 42s-12-24-20-44c-8 18-12 34-20 34s-12-24-20-36c-6 14-8 28-16 28s-12-18-16-28l-10 6z" fill="#FFFFFF"></path>
+          <path d="M380 414l-14 126h20zM434 426l10 132h-20zM324 414l-18 96h14zM466 404l22 118h-16z" fill="#144A75"></path>
+          <path d="M0 586c210-26 590-26 800 0v94H0z" fill="#FCC054"></path>
+          <path d="M442 574c126-6 254 0 358 12v94H442z" fill="#F3B53A"></path>
+          <g>
+            <rect x="118" y="568" width="46" height="28" fill="#FFFFFF"></rect>
+            <path d="M112 570l29-20 29 20z" fill="#F2754D"></path>
+            <rect x="134" y="578" width="12" height="18" fill="#51BFE6"></rect>
+            <rect x="188" y="574" width="38" height="24" fill="#FFFFFF"></rect>
+            <path d="M183 576l24-17 24 17z" fill="#F2754D"></path>
+            <rect x="200" y="582" width="12" height="16" fill="#51BFE6"></rect>
+            <rect x="632" y="570" width="46" height="28" fill="#FFFFFF"></rect>
+            <path d="M626 572l29-20 29 20z" fill="#F2754D"></path>
+            <rect x="648" y="580" width="12" height="18" fill="#51BFE6"></rect>
+          </g>
+          <g fill="#2F6F68">
+            <circle cx="258" cy="560" r="19"></circle>
+            <circle cx="286" cy="566" r="14"></circle>
+            <circle cx="586" cy="564" r="15"></circle>
+            <circle cx="754" cy="558" r="18"></circle>
+          </g>
+          <g fill="#0A2A3D">
+            <rect x="255" y="572" width="6" height="14"></rect>
+            <rect x="583" y="574" width="6" height="10"></rect>
+            <rect x="751" y="570" width="6" height="14"></rect>
+          </g>
+          <path d="M324 680c6-40-18-66 0-92h32c-18 28 8 52 14 92z" fill="#E6EBEE"></path>
+          <path d="M340 676c2-34-10-58-2-84" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="8 8"></path>
+          <g transform="translate(454 562)">
+            <ellipse cx="0" cy="0" rx="18" ry="7" transform="rotate(-24)" fill="none" stroke="#D9F1FA" stroke-width="2"></ellipse>
+            <ellipse cx="0" cy="0" rx="18" ry="7" transform="rotate(24)" fill="none" stroke="#D9F1FA" stroke-width="2"></ellipse>
+            <circle cx="0" cy="0" r="11" fill="#FFFFFF"></circle>
+            <circle cx="-3.8" cy="-.5" r="3" fill="none" stroke="#0A2A3D" stroke-width="1.5"></circle>
+            <circle cx="3.8" cy="-.5" r="3" fill="none" stroke="#0A2A3D" stroke-width="1.5"></circle>
+            <circle cx="14" cy="-12" r="3.4" fill="#FCC054"></circle>
+          </g>
+          <path d="M0 680v-44q110-46 232 44z" fill="#51BFE6"></path>
+          <path d="M800 680v-48q-104-30-212 48z" fill="#2DABDE"></path>
+          <rect width="800" height="680" filter="url(#grain)" opacity=".14" style="mix-blend-mode:soft-light"></rect>
+        </svg>
+
+        <div class="chip chip-top">
+          <span class="sun-dot" aria-hidden="true"></span>
+          <div>
+            <strong>jiangjf.com</strong>
+            <span>把 AI 用起来 · 点开即体验</span>
           </div>
         </div>
-
-        <div class="hero-right" aria-label="社交平台入口">
-          <div class="chips">
-            <a class="chip chip-blue" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a>
-            <a class="chip" href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer">B站</a>
-            <a class="chip" href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer">抖音</a>
+        <div class="chip chip-bot">
+          <div>
+            <span>观点作品</span>
+            <b>3 个</b>
           </div>
-          <span class="chip chip-muted">小红书 · 视频号：江老师用 AI</span>
+          <div>
+            <span>课堂关卡</span>
+            <b>100+ 关</b>
+          </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- 下排三联等宽作品卡 -->
-      <section class="projects-grid" id="works" aria-label="三个精选项目">
-        <!-- 01 课堂小游戏 -->
-        <article class="card project-card" data-reveal>
-          <div class="project-top">
-            <div class="p-head">
-              <span class="p-idx">01</span>
-              <span class="p-name">课堂小游戏 · class-game</span>
-            </div>
-            <h2 class="p-belief">学习，应该是快乐的，在游戏中进行。</h2>
-            <p class="p-desc">
-              把小学数学课本知识点做成 100+ 课堂交互小游戏，断网双击可玩，把课堂本该有的互动补回来。
-            </p>
+    <!-- 下排三联等宽作品卡（真实截图 + 真实链接） -->
+    <section class="sec" id="works" aria-label="三个精选项目">
+      <div class="wrap">
+        <div class="sec-head">
+          <div class="reveal">
+            <span class="eyebrow">三个项目，三个观点</span>
+            <h2 class="h2">点开就能直接体验</h2>
           </div>
+          <p class="lead reveal">我做的每个产品都是为了表达观点而存在，不讲原理，直接用起来。</p>
+        </div>
 
-          <a class="frame" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer" aria-label="试玩课堂小游戏地图">
-            <div class="frame-bar" aria-hidden="true">
-              <span class="frame-dots"><i></i><i></i><i></i></span>
-              <span class="frame-url">课堂教学游戏工坊</span>
-            </div>
-            <div class="shot">
+        <div class="works-grid">
+          <!-- 01 课堂小游戏 -->
+          <article class="work-card reveal">
+            <a class="work-shot" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer" aria-label="试玩课堂小游戏地图">
               <img src="assets/works/class-game.webp" width="1200" height="750" loading="lazy" decoding="async" alt="课堂小游戏地图界面截图：按年级与知识点排布的互动数学小游戏">
-            </div>
-          </a>
-
-          <div class="p-foot">
-            <a class="btn btn-primary" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer">
-              试玩游戏地图
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
-            <span class="status"><i class="dot-ok" aria-hidden="true"></i>在线可玩</span>
-          </div>
-        </article>
-
-        <!-- 02 我的 YouTube 首页 -->
-        <article class="card project-card" data-reveal>
-          <div class="project-top">
-            <div class="p-head">
-              <span class="p-idx">02</span>
-              <span class="p-name">我的 YouTube 首页 · new-youtube</span>
+            <div class="work-body">
+              <span class="work-k">01 · 课堂小游戏 · class-game</span>
+              <h3 class="h3">学习，应该是快乐的，在游戏中进行。</h3>
+              <p class="p">把小学数学课本知识点做成 100+ 课堂交互小游戏，断网双击可玩，把课堂本该有的互动补回来。</p>
             </div>
-            <h2 class="p-belief">每个人都可以构建自己的 YouTube，关注深度内容，关注创造者的内容。</h2>
-            <p class="p-desc">
-              告别推荐算法，只订阅 36 个有分量的对谈频道，每集都配好 AI 写的一句话推荐理由。
-            </p>
-          </div>
-
-          <a class="frame" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="打开我的 YouTube 首页">
-            <div class="frame-bar" aria-hidden="true">
-              <span class="frame-dots"><i></i><i></i><i></i></span>
-              <span class="frame-url">new-youtube.jiangjf.com</span>
+            <div class="work-foot">
+              <a class="btn btn-cloud btn-sm" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer">
+                <span>试玩游戏地图</span>
+                <svg class="ar" width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
+              </a>
+              <span class="work-status"><i></i>在线可玩</span>
             </div>
-            <div class="shot">
+          </article>
+
+          <!-- 02 我的 YouTube 首页 -->
+          <article class="work-card reveal">
+            <a class="work-shot" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="打开我的 YouTube 首页">
               <img src="assets/works/youtube-home.webp" width="1200" height="750" loading="lazy" decoding="async" alt="我的 YouTube 首页界面截图：清爽的创造者访谈与深度内容列表">
-            </div>
-          </a>
-
-          <div class="p-foot">
-            <a class="btn btn-primary" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer">
-              打开新首页
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
-          </div>
-        </article>
-
-        <!-- 03 GitHub 极简版 -->
-        <article class="card project-card" data-reveal>
-          <div class="project-top">
-            <div class="p-head">
-              <span class="p-idx">03</span>
-              <span class="p-name">GitHub 极简版 · github-minimal</span>
+            <div class="work-body">
+              <span class="work-k">02 · 我的 YouTube 首页 · new-youtube</span>
+              <h3 class="h3">每个人都可以构建自己的 YouTube，关注深度内容，关注创造者的内容。</h3>
+              <p class="p">告别推荐算法，只订阅 36 个有分量的对谈频道，每集都配好 AI 写的一句话推荐理由。</p>
             </div>
-            <h2 class="p-belief">GitHub 可以是极简版，不需要那么复杂——所有的复杂都应该留给 Agent。</h2>
-            <p class="p-desc">
-              每个开源项目只留解决什么问题与真实效果，10 秒看懂一张卡，一键复制交给 AI Agent 用。
-            </p>
-          </div>
-
-          <a class="frame" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="打开 GitHub 极简版">
-            <div class="frame-bar" aria-hidden="true">
-              <span class="frame-dots"><i></i><i></i><i></i></span>
-              <span class="frame-url">github-minimal.jiangjf.com</span>
+            <div class="work-foot">
+              <a class="btn btn-cloud btn-sm" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer">
+                <span>打开新首页</span>
+                <svg class="ar" width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
+              </a>
+              <span class="work-status"><i></i>已上线</span>
             </div>
-            <div class="shot">
+          </article>
+
+          <!-- 03 GitHub 极简版 -->
+          <article class="work-card reveal">
+            <a class="work-shot" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="打开 GitHub 极简版">
               <img src="assets/works/github-minimal.webp" width="1200" height="750" loading="lazy" decoding="async" alt="GitHub 极简版界面截图：用简洁卡片展示开源项目解决的问题与真实效果">
-            </div>
-          </a>
-
-          <div class="p-foot">
-            <a class="btn btn-primary" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer">
-              打开极简版
-              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>
             </a>
-          </div>
-        </article>
-      </section>
-    </div>
+            <div class="work-body">
+              <span class="work-k">03 · GitHub 极简版 · github-minimal</span>
+              <h3 class="h3">GitHub 可以是极简版，不需要那么复杂——所有的复杂都应该留给 Agent。</h3>
+              <p class="p">每个开源项目只留解决什么问题与真实效果，10 秒看懂一张卡，一键复制交给 AI Agent 用。</p>
+            </div>
+            <div class="work-foot">
+              <a class="btn btn-cloud btn-sm" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer">
+                <span>打开极简版</span>
+                <svg class="ar" width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
+              </a>
+              <span class="work-status"><i></i>已上线</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 通栏天空带 -->
+    <section class="band" id="philosophy">
+      <svg class="band-cloud c1" aria-hidden="true"><use href="#cloud"></use></svg>
+      <svg class="band-cloud c2" aria-hidden="true"><use href="#cloud"></use></svg>
+      <div class="wrap band-grid">
+        <div class="band-copy">
+          <span class="tag reveal">把个人品牌当作产品来做</span>
+          <h2 class="h2 reveal">不讲原理，<br>只教把 AI 用起来</h2>
+          <p class="p reveal">学习 AI 不是去全面了解 AI，那没有意义——要关注的是你自己场景里的提效。所有公开项目都在主页和 GitHub 持续更新。</p>
+          <a class="btn btn-sun reveal" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">
+            <span>去 GitHub 看全部项目</span>
+            <svg class="ar" width="16" height="16" aria-hidden="true"><use href="#arrow"></use></svg>
+          </a>
+        </div>
+        <div class="band-stats">
+          <div class="stat-card reveal"><b class="num">100<small>+</small></b><span>小学数学课堂交互小游戏，断网双击可玩</span></div>
+          <div class="stat-card reveal"><b class="num">36<small>个</small></b><span>精选深度对谈频道，告别算法推荐干扰</span></div>
+          <div class="stat-card reveal"><b class="num">10<small>秒</small></b><span>看懂一个热门开源项目并交给 AI Agent</span></div>
+        </div>
+      </div>
+    </section>
   </main>
 
   <footer class="footer">
-    <div class="container footer-inner">
-      <p>江老师用 AI · 不讲原理，只教做事 · <a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a> · jiangjf.com</p>
+    <div class="wrap">
+      <div class="foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="#top">
+            <svg class="mark" viewBox="0 0 32 32" aria-hidden="true">
+              <circle cx="16" cy="16" r="16" fill="#FCC054"></circle>
+              <ellipse cx="16" cy="16.5" rx="11" ry="4.4" transform="rotate(-24 16 16.5)" fill="none" stroke="#0A2A3D" stroke-width="1.5"></ellipse>
+              <ellipse cx="16" cy="16.5" rx="11" ry="4.4" transform="rotate(24 16 16.5)" fill="none" stroke="#0A2A3D" stroke-width="1.5"></ellipse>
+              <circle cx="16" cy="16.5" r="6.4" fill="#0A2A3D"></circle>
+              <circle cx="13.8" cy="16.2" r="1.8" fill="none" stroke="#FCC054" stroke-width="1.2"></circle>
+              <circle cx="18.2" cy="16.2" r="1.8" fill="none" stroke="#FCC054" stroke-width="1.2"></circle>
+            </svg>
+            <span>江老师用 AI</span>
+          </a>
+          <p>不讲原理，只教做事。希望所有人都把 AI 真正用起来。</p>
+        </div>
+        <div>
+          <h4>观点作品</h4>
+          <ul>
+            <li><a href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer">课堂小游戏</a></li>
+            <li><a href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer">我的 YouTube 首页</a></li>
+            <li><a href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer">GitHub 极简版</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>公开平台</h4>
+          <ul>
+            <li><a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a></li>
+            <li><a href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer">B站 · 区块list</a></li>
+            <li><a href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer">抖音 · 江老师用 AI</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>更多关注</h4>
+          <ul>
+            <li><span>小红书：江老师用 AI</span></li>
+            <li><span>视频号：江老师用 AI</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-bottom">
+        <span>江老师用 AI · 不讲原理，只教做事 · <a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a></span>
+        <span>jiangjf.com</span>
+      </div>
     </div>
   </footer>
 
-  <script src="main.js?v=2" defer></script>
+  <script src="main.js?v=3" defer></script>
 </body>
 </html>
