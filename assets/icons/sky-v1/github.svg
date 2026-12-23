@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="GitHub 极简版 · 代码伙伴">
+  <rect y="29" width="64" height="16" rx="6" fill="#51BFE6"/>
+  <path d="M33 20 42 8" stroke="#0A86C2" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="43" cy="8" r="7" fill="#FCC054"/>
+  <rect x="6" y="17" width="52" height="40" rx="14" fill="#0D9BD8"/>
+  <path fill="#0A86C2" d="M6 42c12 6 36 5 52-10v11a14 14 0 0 1-14 14H20A14 14 0 0 1 6 43Z"/>
+  <path d="m23 28-7 6.5 7 6.5m18-13 7 6.5-7 6.5" fill="none" stroke="#FFFFFF" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+  <path d="M28 46q4 4 8 0" fill="none" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"/>
+</svg>
