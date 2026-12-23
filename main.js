@@ -232,7 +232,7 @@
         target: 'project:' + proj,
         meta: {
           kind: 'project',
-          pos: targetEl.classList.contains('frame') ? 'preview' : 'cta',
+          pos: (targetEl.classList.contains('frame') || targetEl.classList.contains('col-shot')) ? 'preview' : 'cta',
           host: u.hostname
         }
       });
