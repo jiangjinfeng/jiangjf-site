@@ -274,17 +274,20 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
 
 .cols{
   display:grid;
-  grid-template-columns:repeat(3,minmax(0,1fr));
+  grid-template-columns:repeat(2,minmax(0,1fr));
   border-top:1px solid var(--line);
 }
 .col{
   display:flex;
   flex-direction:column;
   gap:12px;
-  padding:28px 24px 0;
+  padding:28px 28px 28px;
 }
-.col + .col{
+.col:nth-child(even){
   border-left:1px solid var(--line);
+}
+.col:nth-child(n+3){
+  border-top:1px solid var(--line);
 }
 .col-idx{
   display:inline-flex;

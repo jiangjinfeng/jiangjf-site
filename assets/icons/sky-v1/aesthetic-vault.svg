@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="审美灵感库 · 取景山窗">
+  <rect x="6" y="7" width="49" height="49" rx="10" transform="rotate(-12 30 32)" fill="#51BFE6"/>
+  <rect x="10" y="10" width="52" height="50" rx="10" fill="#0D9BD8"/>
+  <path fill="#0A86C2" d="M10 44C25 50 50 43 62 30v20a10 10 0 0 1-10 10H20a10 10 0 0 1-10-10Z"/>
+  <rect x="16" y="16" width="40" height="38" rx="5" fill="#D9F1FA"/>
+  <circle cx="43" cy="27" r="7" fill="#FCC054"/>
+  <path fill="#51BFE6" d="M16 41l9-11q3-4 6 0l18 22-8 2H21a5 5 0 0 1-5-5Z"/>
+  <path fill="#FFFFFF" d="M16 44c17 2 26-12 40-6v11a5 5 0 0 1-5 5H21a5 5 0 0 1-5-5Z"/>
+</svg>

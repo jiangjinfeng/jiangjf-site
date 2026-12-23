@@ -215,7 +215,8 @@
   var PROJECT_HOSTS = {
     'kids-math-track-d2ku.zai.site': 'class-game',
     'new-youtube.jiangjf.com': 'new-youtube',
-    'github-minimal.jiangjf.com': 'github-minimal'
+    'github-minimal.jiangjf.com': 'github-minimal',
+    'taste.jiangjf.com': 'aesthetic-vault'
   };
   document.addEventListener('click', function (e) {
     var targetEl = e.target && e.target.closest ? e.target.closest('a[href]') : null;
