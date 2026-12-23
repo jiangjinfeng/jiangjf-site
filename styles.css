@@ -25,7 +25,7 @@
   --font:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
   --wrap:1200px;
   --gutter:32px;
-  --sec:96px;
+  --sec:72px;
 }
 
 *,*::before,*::after{box-sizing:border-box}
@@ -196,10 +196,10 @@ img,svg{display:block}
 .nav.open .nav-toggle span:nth-child(2){opacity:0}
 .nav.open .nav-toggle span:nth-child(3){transform:translateY(-7px) rotate(-45deg)}
 
-/* ===== 四层明暗交错区块：统一高度与上下留白节奏 ===== */
+/* ===== 四层明暗交错区块：桌面端统一 720px 等高节拍 ===== */
 .sec-mist,.sec-white,.sec-cyan,.sec-stats{
   padding:var(--sec) 0;
-  min-height:540px;
+  min-height:720px;
   display:flex;
   align-items:center;
 }
@@ -267,7 +267,7 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   grid-template-columns:minmax(0,1fr) minmax(0,1fr);
   gap:24px 48px;
   align-items:end;
-  margin-bottom:52px;
+  margin-bottom:36px;
 }
 .sec-head .h2{margin-top:14px}
 .sec-head .lead{max-width:440px;justify-self:end}
@@ -280,8 +280,8 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
 .col{
   display:flex;
   flex-direction:column;
-  gap:14px;
-  padding:36px 24px 0;
+  gap:12px;
+  padding:28px 24px 0;
 }
 .col + .col{
   border-left:1px solid var(--line);
