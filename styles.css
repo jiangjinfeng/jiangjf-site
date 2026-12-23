@@ -22,7 +22,7 @@
   --r-xl:28px;
   --r-lg:20px;
   --r-md:14px;
-  --font:"Avenir Next",Avenir,Futura,"Helvetica Neue","PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
+  --font:-apple-system,BlinkMacSystemFont,"PingFang SC","Hiragino Sans GB","Microsoft YaHei","Noto Sans SC",sans-serif;
   --wrap:1200px;
   --gutter:32px;
   --sec:104px;
