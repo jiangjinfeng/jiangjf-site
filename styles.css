@@ -281,10 +281,9 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   display:flex;
   flex-direction:column;
   gap:14px;
-  padding:36px 28px 0 0;
+  padding:36px 24px 0;
 }
 .col + .col{
-  padding-left:28px;
   border-left:1px solid var(--line);
 }
 .col-idx{
