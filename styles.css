@@ -275,17 +275,26 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
 .cols{
   display:flex;
   flex-direction:column;
-  border-top:1px solid var(--line);
+  gap:28px;
 }
 .col{
   display:grid;
   grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);
-  gap:48px 56px;
+  gap:32px 44px;
   align-items:center;
-  padding:56px 0;
+  padding:28px 32px;
+  background:var(--mist);
+  border:1.5px solid #CFE3EE;
+  border-radius:var(--r-lg);
+  box-shadow:0 4px 18px rgba(10,42,61,.05);
+  transition:border-color .18s ease,box-shadow .18s ease;
 }
-.col + .col{
-  border-top:1px solid var(--line);
+.col:hover{
+  border-color:var(--cyan);
+  box-shadow:0 6px 22px rgba(10,42,61,.07);
+}
+.js .col.reveal{
+  transition:opacity .7s cubic-bezier(.2,.7,.2,1),transform .7s cubic-bezier(.2,.7,.2,1),border-color .18s ease,box-shadow .18s ease;
 }
 .col:nth-child(even){
   grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);
@@ -322,10 +331,10 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   display:block;
   width:100%;
   aspect-ratio:16/10;
-  border-radius:var(--r-lg);
+  border-radius:12px;
   overflow:hidden;
   border:1px solid var(--line);
-  background:var(--mist);
+  background:var(--surface);
   transition:border-color .18s ease;
 }
 .col-shot:hover{border-color:var(--sky)}
@@ -496,7 +505,7 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
 @media (max-width:1100px){
   .sec-head,.cyan-grid{grid-template-columns:1fr;gap:32px}
   .sec-head .lead{justify-self:start}
-  .col{gap:36px 40px;padding:44px 0}
+  .col{gap:28px 32px;padding:24px 26px}
 }
 @media (max-width:900px){
   :root{--gutter:24px;--sec:64px}
@@ -535,17 +544,19 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   .foot-grid li{font-size:14px}
 }
 @media (max-width:767px){
+  .cols{gap:20px}
   .col,
   .col:nth-child(even){
     grid-template-columns:1fr;
-    gap:20px;
-    padding:36px 0;
+    gap:18px;
+    padding:18px;
+    border-radius:16px;
   }
   .col:nth-child(even) .col-shot,
   .col:nth-child(even) .col-body{
     order:0;
   }
-  .col-shot{border-radius:var(--r-md)}
+  .col-shot{border-radius:12px}
   .col .h3{font-size:20px}
 }
 @media (max-width:520px){
