@@ -1,4 +1,4 @@
-# 江老师用 AI · jiangjf.com
+# 江博士用 AI · jiangjf.com
 
 个人品牌官网（个人主页 + 精选作品集），部署目标：**Cloudflare Pages**，绑定域名 **jiangjf.com**。
 
