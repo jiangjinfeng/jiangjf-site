@@ -312,18 +312,40 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   display:flex;
   flex-direction:column;
   align-items:flex-start;
-  gap:16px;
+  gap:14px;
   min-width:0;
+}
+.vp-badge{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  height:28px;
+  padding:0 12px;
+  border-radius:999px;
+  background:var(--cyan-pale);
+  color:var(--ink);
+  font-size:13px;
+  font-weight:700;
+  letter-spacing:.08em;
+  white-space:nowrap;
+}
+.vp-badge::before{
+  content:"";
+  width:7px;
+  height:7px;
+  border-radius:50%;
+  background:var(--amber);
+  flex:none;
 }
 .col-idx{
   display:inline-flex;
   align-items:center;
   gap:8px;
   min-height:24px;
-  font-size:13px;
+  font-size:14px;
   font-weight:600;
-  letter-spacing:.04em;
-  color:var(--link);
+  letter-spacing:.03em;
+  color:var(--ink-2);
   white-space:nowrap;
   overflow:hidden;
   text-overflow:ellipsis;
@@ -350,8 +372,9 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
 }
 .col-shot:hover img{transform:scale(1.015)}
 .col .h3{
-  font-size:clamp(21px,1.9vw,26px);
-  line-height:1.45;
+  font-size:clamp(22px,2.05vw,28px);
+  font-weight:700;
+  line-height:1.42;
   color:var(--ink);
 }
 .col-actions{
@@ -378,78 +401,16 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   background:var(--cyan);
   color:var(--ink);
   scroll-margin-top:76px;
+  min-height:0;
+  padding:88px 0;
 }
-.cyan-grid{
-  display:grid;
-  grid-template-columns:minmax(0,1fr) minmax(0,1.12fr);
-  gap:56px;
-  align-items:center;
+.cyan-manifesto{
+  max-width:760px;
+  text-align:center;
 }
 .sec-cyan .eyebrow{color:var(--ink)}
-.sec-cyan .h2{margin:14px 0 18px;color:var(--ink)}
-.sec-cyan .p{color:var(--ink);max-width:440px}
-
-.entry-card{
-  background:var(--surface);
-  border-radius:var(--r-xl);
-  padding:28px 30px;
-  display:flex;
-  flex-direction:column;
-  gap:14px;
-}
-.entry-head{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:12px;
-  padding-bottom:14px;
-  border-bottom:1px solid var(--line);
-}
-.entry-head span{font-size:13px;color:var(--ink-2)}
-.entry-head b{
-  padding:5px 12px;
-  border-radius:999px;
-  background:var(--amber);
-  font-size:12px;
-  font-weight:600;
-  color:var(--ink);
-}
-.now-card{
-  scroll-margin-top:96px;
-}
-.now-row{
-  display:flex;
-  flex-direction:column;
-  gap:4px;
-  padding:10px 0;
-}
-.now-row + .now-row{border-top:1px solid var(--line)}
-.now-top{
-  display:flex;
-  align-items:center;
-  justify-content:space-between;
-  gap:10px;
-  flex-wrap:wrap;
-}
-.now-row strong{font-size:15px;color:var(--ink)}
-.now-row small{font-size:13px;line-height:1.65;color:var(--ink-2)}
-.now-tag{
-  display:inline-flex;
-  align-items:center;
-  gap:6px;
-  font-size:12px;
-  font-weight:600;
-  color:var(--link);
-  white-space:nowrap;
-}
-.now-tag::before{
-  content:"";
-  width:6px;
-  height:6px;
-  border-radius:50%;
-  background:var(--sky);
-  flex:none;
-}
+.sec-cyan .h2{margin:16px 0 20px;color:var(--ink)}
+.sec-cyan .p{color:var(--ink);font-size:clamp(16px,1.3vw,18px);line-height:1.85;margin:0 auto}
 
 /* ===== 4. 数据与收尾（浅雾底 #F5F9FA） ===== */
 .sec-stats{
@@ -536,7 +497,7 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
 
 /* ===== 响应式（1440 / 1024 / 768 / 390 无横向溢出） ===== */
 @media (max-width:1100px){
-  .sec-head,.cyan-grid{grid-template-columns:1fr;gap:32px}
+  .sec-head{grid-template-columns:1fr;gap:32px}
   .sec-head .lead{justify-self:start}
   .col{gap:28px 32px;padding:24px 26px}
 }
@@ -594,6 +555,6 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
 }
 @media (max-width:520px){
   .btn{height:auto;min-height:48px;padding:12px 20px;font-size:15px;max-width:100%;white-space:normal;text-align:center}
-  .entry-card,.cta-box{padding:24px 20px}
+  .cta-box{padding:24px 20px}
   .foot-grid{grid-template-columns:1fr 1fr}
 }
