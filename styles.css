@@ -113,6 +113,8 @@ img,svg{display:block}
 .btn:hover .ar{transform:translateX(4px)}
 .btn-sun{background:var(--amber);color:var(--ink)}
 .btn-sun:hover{background:var(--amber-deep)}
+.btn-sky{background:var(--sky);color:#FFFFFF}
+.btn-sky:hover{background:var(--sky-deep)}
 .btn-cloud{background:var(--surface);color:var(--ink);border-color:var(--line)}
 .btn-cloud:hover{border-color:var(--sky);color:var(--link)}
 .btn-sm{height:40px;padding:0 18px;font-size:14px}
@@ -213,7 +215,8 @@ img,svg{display:block}
 .hero .display{margin-top:18px}
 .hero .lead{max-width:580px;margin:22px auto 0}
 .hero .lead strong{color:var(--ink);font-weight:600}
-.hero .actions{justify-content:center;margin-top:34px}
+.hero-sub{max-width:580px;margin:10px auto 0;font-size:clamp(15px,1.2vw,17px);line-height:1.7;color:var(--ink-2)}
+.hero .actions{justify-content:center;margin-top:32px}
 
 .profile-strip{
   max-width:820px;
@@ -351,14 +354,20 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   line-height:1.45;
   color:var(--ink);
 }
+.col-actions{
+  display:flex;
+  flex-wrap:wrap;
+  align-items:center;
+  gap:12px 18px;
+  padding-top:4px;
+}
 .more-link{
   display:inline-flex;
   align-items:center;
   gap:6px;
-  font-size:15px;
+  font-size:14px;
   font-weight:600;
   color:var(--link);
-  padding-top:4px;
 }
 .more-link svg{transition:transform .2s ease}
 .more-link:hover{text-decoration:underline;text-underline-offset:4px}
@@ -405,18 +414,42 @@ a.chip-pill:hover{border-color:var(--sky);color:var(--link)}
   font-weight:600;
   color:var(--ink);
 }
-.entry-row{
+.now-card{
+  scroll-margin-top:96px;
+}
+.now-row{
+  display:flex;
+  flex-direction:column;
+  gap:4px;
+  padding:10px 0;
+}
+.now-row + .now-row{border-top:1px solid var(--line)}
+.now-top{
   display:flex;
   align-items:center;
   justify-content:space-between;
-  gap:14px;
-  padding:10px 0;
+  gap:10px;
+  flex-wrap:wrap;
 }
-.entry-row + .entry-row{border-top:1px solid var(--line)}
-.entry-row strong{display:block;font-size:15px;color:var(--ink)}
-.entry-row small{font-size:13px;color:var(--ink-2)}
-.entry-go{font-size:13px;font-weight:600;color:var(--link);white-space:nowrap}
-.entry-row:hover .entry-go{text-decoration:underline;text-underline-offset:3px}
+.now-row strong{font-size:15px;color:var(--ink)}
+.now-row small{font-size:13px;line-height:1.65;color:var(--ink-2)}
+.now-tag{
+  display:inline-flex;
+  align-items:center;
+  gap:6px;
+  font-size:12px;
+  font-weight:600;
+  color:var(--link);
+  white-space:nowrap;
+}
+.now-tag::before{
+  content:"";
+  width:6px;
+  height:6px;
+  border-radius:50%;
+  background:var(--sky);
+  flex:none;
+}
 
 /* ===== 4. 数据与收尾（浅雾底 #F5F9FA） ===== */
 .sec-stats{
