@@ -31,6 +31,7 @@
   <meta name="twitter:image" content="https://jiangjf.com/assets/og-cover.jpg?v=2">
 
   <link rel="stylesheet" href="styles.css?v=16">
+  <script defer src="https://analytics.jiangjf.com/t.js"></script>
 
   <script type="application/ld+json">
     {
@@ -51,7 +52,7 @@
   </script>
 </head>
 <body>
-  <a class="skip-link" href="#main">跳到正文</a>
+  <a class="skip-link" href="#main" data-track="click:nav:skip">跳到正文</a>
 
   <svg width="0" height="0" class="svg-defs" aria-hidden="true" focusable="false">
     <symbol id="arrow" viewBox="0 0 16 16">
@@ -62,13 +63,13 @@
   <!-- 0. 纯白顶栏 -->
   <header class="nav" id="topbar">
     <div class="wrap">
-      <a class="brand" href="#top" aria-label="江博士用 AI">
+      <a class="brand" href="#top" aria-label="江博士用 AI" data-track="click:nav:brand">
         <img class="mark" alt="" width="32" height="32" src="assets/icons/sky-v1/jiangjf.svg?v=sky-v1">
         <span>江博士用 AI</span>
       </a>
 
       <div class="nav-actions">
-        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks">
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开菜单" aria-expanded="false" aria-controls="navLinks" data-track="toggle:nav:menu">
           <span></span>
           <span></span>
           <span></span>
@@ -76,9 +77,9 @@
       </div>
 
       <nav class="nav-links" id="navLinks" aria-label="主导航与外部平台">
-        <a href="#works">作品</a>
-        <a href="#belief">观点</a>
-        <a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="#works" data-track="click:nav:works">作品</a>
+        <a href="#belief" data-track="click:nav:belief">观点</a>
+        <a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer" data-track="outbound:nav:github">GitHub</a>
       </nav>
     </div>
   </header>
@@ -96,11 +97,11 @@
         </p>
         <p class="hero-sub reveal">免费体验我用 AI 做的实用工具、开源工作流与真实提效实战。</p>
         <div class="actions reveal">
-          <a class="btn btn-sun" href="#works">
+          <a class="btn btn-sun" href="#works" data-track="click:hero:works">
             <span>免费体验在线作品</span>
             <svg class="ar" width="16" height="16" aria-hidden="true"><use href="#arrow"></use></svg>
           </a>
-          <a class="btn btn-cloud" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a>
+          <a class="btn btn-cloud" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer" data-track="outbound:hero:github">GitHub @jiangjinfeng</a>
         </div>
 
         <div class="profile-strip reveal">
@@ -112,9 +113,9 @@
             </div>
           </div>
           <div class="profile-chips" aria-label="社交平台入口">
-            <a class="chip-pill" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub</a>
-            <a class="chip-pill" href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer">B站</a>
-            <a class="chip-pill" href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer">抖音</a>
+            <a class="chip-pill" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer" data-track="outbound:social:github" data-track-meta="hero">GitHub</a>
+            <a class="chip-pill" href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer" data-track="outbound:social:bilibili" data-track-meta="hero">B站</a>
+            <a class="chip-pill" href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer" data-track="outbound:social:douyin" data-track-meta="hero">抖音</a>
             <span class="chip-pill">小红书 · 视频号：江博士用 AI</span>
           </div>
         </div>
@@ -133,7 +134,7 @@
 
         <div class="cols">
           <article class="col reveal">
-            <a class="col-shot" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验课堂小游戏">
+            <a class="col-shot" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验课堂小游戏" data-track="outbound:project:class-game" data-track-meta="preview">
               <img src="assets/works/class-game.webp" width="1200" height="750" loading="lazy" decoding="async" alt="课堂小游戏地图界面截图：按年级与知识点排布的互动数学小游戏">
             </a>
             <div class="col-body">
@@ -141,7 +142,7 @@
               <h3 class="h3">学习，应该是快乐的——100+ 小学数学题，在游戏中直接玩会。</h3>
               <span class="col-idx"><img width="24" height="24" alt="" src="assets/icons/sky-v1/class-game.svg?v=sky-v1">课堂小游戏</span>
               <div class="col-actions">
-                <a class="btn btn-sm btn-sky" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer">
+                <a class="btn btn-sm btn-sky" href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:class-game" data-track-meta="cta">
                   <span>免费在线体验</span>
                   <svg class="ar" width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
                 </a>
@@ -150,7 +151,7 @@
           </article>
 
           <article class="col reveal">
-            <a class="col-shot" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验我的 YouTube 首页">
+            <a class="col-shot" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验我的 YouTube 首页" data-track="outbound:project:new-youtube" data-track-meta="preview">
               <img src="assets/works/youtube-home.webp" width="1200" height="750" loading="lazy" decoding="async" alt="我的 YouTube 首页界面截图：清爽的创造者访谈与深度内容列表">
             </a>
             <div class="col-body">
@@ -158,11 +159,11 @@
               <h3 class="h3">受不了推荐算法？每个人都可以构建自己的 YouTube，只看深度与创造者内容。</h3>
               <span class="col-idx"><img width="24" height="24" alt="" src="assets/icons/sky-v1/youtube.svg?v=sky-v1">我的 YouTube 首页</span>
               <div class="col-actions">
-                <a class="btn btn-sm btn-sky" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer">
+                <a class="btn btn-sm btn-sky" href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:new-youtube" data-track-meta="cta">
                   <span>免费在线体验</span>
                   <svg class="ar" width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
                 </a>
-                <a class="more-link" href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer">
+                <a class="more-link" href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer" data-track="outbound:video:new-youtube" data-track-meta="bilibili">
                   <span>看演示视频</span>
                   <svg width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
                 </a>
@@ -171,7 +172,7 @@
           </article>
 
           <article class="col reveal">
-            <a class="col-shot" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验 GitHub 极简版">
+            <a class="col-shot" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验 GitHub 极简版" data-track="outbound:project:github-minimal" data-track-meta="preview">
               <img src="assets/works/github-minimal.webp" width="1200" height="750" loading="lazy" decoding="async" alt="GitHub 极简版界面截图：用简洁卡片展示开源项目解决的问题与真实效果">
             </a>
             <div class="col-body">
@@ -179,11 +180,11 @@
               <h3 class="h3">受不了 GitHub 太复杂？10 秒看懂开源项目，把复杂留给 Agent。</h3>
               <span class="col-idx"><img width="24" height="24" alt="" src="assets/icons/sky-v1/github.svg?v=sky-v1">GitHub 极简版</span>
               <div class="col-actions">
-                <a class="btn btn-sm btn-sky" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer">
+                <a class="btn btn-sm btn-sky" href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:github-minimal" data-track-meta="cta">
                   <span>免费在线体验</span>
                   <svg class="ar" width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
                 </a>
-                <a class="more-link" href="https://www.bilibili.com/video/BV1TFmdzqE39/" target="_blank" rel="noopener noreferrer">
+                <a class="more-link" href="https://www.bilibili.com/video/BV1TFmdzqE39/" target="_blank" rel="noopener noreferrer" data-track="outbound:video:github-minimal" data-track-meta="bilibili">
                   <span>看演示视频</span>
                   <svg width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
                 </a>
@@ -192,7 +193,7 @@
           </article>
 
           <article class="col reveal">
-            <a class="col-shot" href="https://taste.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验审美灵感库">
+            <a class="col-shot" href="https://taste.jiangjf.com/" target="_blank" rel="noopener noreferrer" aria-label="免费在线体验审美灵感库" data-track="outbound:project:aesthetic-vault" data-track-meta="preview">
               <img src="assets/works/aesthetic-vault.webp" width="1200" height="750" loading="lazy" decoding="async" alt="审美灵感库界面截图：聚焦网页、幻灯片与艺术插画的极简刷图工作台">
             </a>
             <div class="col-body">
@@ -200,11 +201,11 @@
               <h3 class="h3">审美不是讲出来的——每天刷好图，再把自己的品味喂给 AI 练出来。</h3>
               <span class="col-idx"><img width="24" height="24" alt="" src="assets/icons/sky-v1/aesthetic-vault.svg?v=sky-v1">审美灵感库</span>
               <div class="col-actions">
-                <a class="btn btn-sm btn-sky" href="https://taste.jiangjf.com/" target="_blank" rel="noopener noreferrer">
+                <a class="btn btn-sm btn-sky" href="https://taste.jiangjf.com/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:aesthetic-vault" data-track-meta="cta">
                   <span>免费在线体验</span>
                   <svg class="ar" width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
                 </a>
-                <a class="more-link" href="https://www.douyin.com/video/7722456331411606794" target="_blank" rel="noopener noreferrer">
+                <a class="more-link" href="https://www.douyin.com/video/7722456331411606794" target="_blank" rel="noopener noreferrer" data-track="outbound:video:aesthetic-vault" data-track-meta="douyin">
                   <span>看演示视频</span>
                   <svg width="14" height="14" aria-hidden="true"><use href="#arrow"></use></svg>
                 </a>
@@ -239,7 +240,7 @@
             <h2>更多开源项目与实操工具，在 GitHub 持续更新</h2>
             <p>欢迎直接体验、提建议，或把喜欢的工具拿去改成你自己的版本。</p>
           </div>
-          <a class="btn btn-sun" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">
+          <a class="btn btn-sun" href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer" data-track="outbound:cta:github">
             <span>访问 GitHub @jiangjinfeng</span>
             <svg class="ar" width="16" height="16" aria-hidden="true"><use href="#arrow"></use></svg>
           </a>
@@ -253,7 +254,7 @@
     <div class="wrap">
       <div class="foot-grid">
         <div class="foot-brand">
-          <a class="brand" href="#top">
+          <a class="brand" href="#top" data-track="click:footer:brand">
             <img class="mark" alt="" width="32" height="32" src="assets/icons/sky-v1/jiangjf.svg?v=sky-v1">
             <span>江博士用 AI</span>
           </a>
@@ -262,18 +263,18 @@
         <div>
           <h4>观点作品</h4>
           <ul>
-            <li><a href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer">课堂小游戏</a></li>
-            <li><a href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer">我的 YouTube 首页</a></li>
-            <li><a href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer">GitHub 极简版</a></li>
-            <li><a href="https://taste.jiangjf.com/" target="_blank" rel="noopener noreferrer">审美灵感库</a></li>
+            <li><a href="https://kids-math-track-d2ku.zai.site/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:class-game" data-track-meta="footer">课堂小游戏</a></li>
+            <li><a href="https://new-youtube.jiangjf.com/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:new-youtube" data-track-meta="footer">我的 YouTube 首页</a></li>
+            <li><a href="https://github-minimal.jiangjf.com/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:github-minimal" data-track-meta="footer">GitHub 极简版</a></li>
+            <li><a href="https://taste.jiangjf.com/" target="_blank" rel="noopener noreferrer" data-track="outbound:project:aesthetic-vault" data-track-meta="footer">审美灵感库</a></li>
           </ul>
         </div>
         <div>
           <h4>公开平台</h4>
           <ul>
-            <li><a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a></li>
-            <li><a href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer">B站 · 区块list</a></li>
-            <li><a href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer">抖音 · 江博士用 AI</a></li>
+            <li><a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer" data-track="outbound:social:github" data-track-meta="footer">GitHub @jiangjinfeng</a></li>
+            <li><a href="https://www.bilibili.com/video/BV1SzUaz1EUN/" target="_blank" rel="noopener noreferrer" data-track="outbound:social:bilibili" data-track-meta="footer">B站 · 区块list</a></li>
+            <li><a href="https://www.douyin.com/video/7720532096497831208" target="_blank" rel="noopener noreferrer" data-track="outbound:social:douyin" data-track-meta="footer">抖音 · 江博士用 AI</a></li>
           </ul>
         </div>
         <div>
@@ -285,12 +286,12 @@
         </div>
       </div>
       <div class="foot-bottom">
-        <span>江博士用 AI · 不讲原理，只教做事 · <a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer">GitHub @jiangjinfeng</a></span>
+        <span>江博士用 AI · 不讲原理，只教做事 · <a href="https://github.com/jiangjinfeng" target="_blank" rel="noopener noreferrer" data-track="outbound:footer:github">GitHub @jiangjinfeng</a></span>
         <span>jiangjf.com</span>
       </div>
     </div>
   </footer>
 
-  <script src="main.js?v=6" defer></script>
+  <script src="main.js?v=7" defer></script>
 </body>
 </html>
